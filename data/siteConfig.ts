@@ -75,8 +75,8 @@ export const siteConfig = {
 
   social: {
     instagram: {
-      handle: "@novaweb.01",
-      url: "https://instagram.com/novaweb.01",
+      handle: "@novaweb.ds",
+      url: "https://instagram.com/novaweb.ds",
     },
     whatsapp: {
       display: "(27) 99784-5060",

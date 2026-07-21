@@ -4,13 +4,18 @@ import { cn, whatsappLink } from "@/lib/utils";
 
 type PackageCardProps = {
   pkg: Package;
+  // Oculta o valor no card (ex: pacotes mensais), mantendo só a chamada para o WhatsApp,
+  // para despertar curiosidade e incentivar o contato direto.
+  showPrice?: boolean;
 };
 
 // Card de pacote/plano, usado em loop dentro de Packages.tsx e também
 // para o pacote de captação avulso em OnDemandServices.tsx.
-export default function PackageCard({ pkg }: PackageCardProps) {
+export default function PackageCard({ pkg, showPrice = true }: PackageCardProps) {
   const priceLabel = `${pkg.priceNote ? `${pkg.priceNote} ` : ""}${pkg.price}${pkg.period ?? ""}`;
-  const message = `Olá! Tenho interesse no ${pkg.name} (${priceLabel}) da NOVAWEB.`;
+  const message = showPrice
+    ? `Olá! Tenho interesse no ${pkg.name} (${priceLabel}) da NOVAWEB.`
+    : `Olá! Tenho interesse no ${pkg.name} da NOVAWEB. Pode me passar mais informações?`;
 
   return (
     <div
@@ -37,36 +42,38 @@ export default function PackageCard({ pkg }: PackageCardProps) {
           {pkg.name}
         </h3>
 
-        <div className="mt-3 flex flex-wrap items-baseline gap-1.5">
-          {pkg.priceNote && (
-            <span
-              className={cn(
-                "font-body text-xs",
-                pkg.highlight ? "text-brand-beige/60" : "text-brand-dark/50"
-              )}
-            >
-              {pkg.priceNote}
-            </span>
-          )}
-          <span
-            className={cn(
-              "font-display text-3xl font-bold",
-              pkg.highlight ? "text-brand-beige" : "text-brand-dark"
+        {showPrice && (
+          <div className="mt-3 flex flex-wrap items-baseline gap-1.5">
+            {pkg.priceNote && (
+              <span
+                className={cn(
+                  "font-body text-xs",
+                  pkg.highlight ? "text-brand-beige/60" : "text-brand-dark/50"
+                )}
+              >
+                {pkg.priceNote}
+              </span>
             )}
-          >
-            {pkg.price}
-          </span>
-          {pkg.period && (
             <span
               className={cn(
-                "font-body text-sm",
-                pkg.highlight ? "text-brand-beige/60" : "text-brand-dark/50"
+                "font-display text-3xl font-bold",
+                pkg.highlight ? "text-brand-beige" : "text-brand-dark"
               )}
             >
-              {pkg.period}
+              {pkg.price}
             </span>
-          )}
-        </div>
+            {pkg.period && (
+              <span
+                className={cn(
+                  "font-body text-sm",
+                  pkg.highlight ? "text-brand-beige/60" : "text-brand-dark/50"
+                )}
+              >
+                {pkg.period}
+              </span>
+            )}
+          </div>
+        )}
       </div>
 
       <ul className="flex flex-1 flex-col gap-3">
