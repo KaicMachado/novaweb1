@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(where python *)",
+      "Bash(where.exe pdfimages *)",
+      "Read(//c/Users/FH/Documents/**)",
+      "Bash(rm -rf novaweb-tmp/.git novaweb-tmp/node_modules novaweb-tmp/.next novaweb-tmp/CLAUDE.md novaweb-tmp/AGENTS.md)",
+      "Bash(cp -r novaweb-tmp/. \"C:\\\\Users\\\\FH\\\\Documents\\\\NovaWeb\")",
+      "Bash(rm -rf novaweb-tmp)",
+      "Bash(npm run *)"
+    ]
+  }
+}
