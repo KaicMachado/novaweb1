@@ -20,7 +20,7 @@ export default function Packages() {
         <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {packages.map((pkg, index) => (
             <Reveal key={pkg.name} delay={index * 0.08} className="h-full">
-              <PackageCard pkg={pkg} />
+              <PackageCard pkg={pkg} showPrice={false} />
             </Reveal>
           ))}
         </div>
