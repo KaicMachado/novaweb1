@@ -20,7 +20,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="mb-6 font-body text-xs font-semibold uppercase tracking-widest2 text-brand-terracotta"
+          className="mb-6 font-body text-xs font-semibold uppercase tracking-widest2 text-brand-orange"
         >
           {siteConfig.hero.eyebrow}
         </motion.p>
@@ -29,7 +29,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="max-w-3xl font-display text-5xl font-bold uppercase leading-[1.05] text-brand-dark sm:text-6xl md:text-7xl"
+          className="max-w-3xl font-display text-5xl font-bold uppercase leading-[1.05] text-brand-text sm:text-6xl md:text-7xl"
         >
           {siteConfig.hero.headline}
         </motion.h1>
@@ -38,7 +38,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="mt-6 max-w-xl font-body text-lg italic text-brand-dark/70 sm:text-xl"
+          className="mt-6 max-w-xl font-body text-lg italic text-brand-text/70 sm:text-xl"
         >
           {siteConfig.hero.tagline}
         </motion.p>
@@ -53,7 +53,7 @@ export default function Hero() {
             href={siteConfig.social.whatsapp.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 rounded-full bg-brand-dark px-7 py-3.5 font-body text-sm font-medium text-brand-beige transition-transform hover:scale-105"
+            className="group inline-flex items-center gap-2 rounded-full bg-brand-orange px-7 py-3.5 font-body text-sm font-medium text-brand-bg transition-transform hover:scale-105"
           >
             {siteConfig.hero.ctaLabel}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -63,7 +63,7 @@ export default function Hero() {
             href={siteConfig.social.instagram.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-brand-dark/30 px-7 py-3.5 font-body text-sm font-medium text-brand-dark transition-colors hover:border-brand-dark hover:bg-brand-dark/5"
+            className="inline-flex items-center gap-2 rounded-full border border-brand-text/25 px-7 py-3.5 font-body text-sm font-medium text-brand-text transition-colors hover:border-brand-blue hover:text-brand-blue"
           >
             <InstagramIcon />
             {siteConfig.social.instagram.handle}

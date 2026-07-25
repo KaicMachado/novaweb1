@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-// Identidade visual NOVAWEB — marrom escuro, terracota/nude e bege claro.
+// Identidade visual NOVAWEB — tema escuro com acentos laranja e azul.
 // Cores e fontes centralizadas aqui para que os componentes nunca usem hex direto.
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
@@ -8,12 +8,16 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          dark: "#3D2620", // marrom escuro — texto, fundo de destaque
-          darker: "#2B1B17", // variação mais escura, usada em gradientes/hover
-          terracotta: "#C89B7B", // terracota/nude — cor de acento principal
-          terracottaLight: "#DAB99C", // tom mais claro do acento, hover/detalhes
-          beige: "#EDEAE4", // bege claro — fundo padrão do site
-          cream: "#F7F5F1", // variação mais clara do bege, cards/seções alternadas
+          bg: "#0A0A0A", // preto suave — fundo padrão do site
+          surface: "#141414", // superfície elevada — cards e caixas
+          surfaceAlt: "#1C1C1E", // variação p/ hover e seções de destaque
+          border: "#2A2A2E", // bordas sutis sobre fundo escuro
+          text: "#F5F5F5", // texto principal claro
+          muted: "#A1A1AA", // texto secundário / apoio
+          orange: "#FCA902", // acento laranja (ações, labels)
+          orangeLight: "#FFBB3C", // tom mais claro do laranja, hover/detalhes
+          blue: "#0192FD", // acento azul (ícones, destaques)
+          blueLight: "#3FACFF", // tom mais claro do azul, hover/detalhes
         },
       },
       fontFamily: {

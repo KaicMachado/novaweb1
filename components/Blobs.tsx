@@ -8,8 +8,8 @@ type BlobsProps = {
 // Formas orgânicas de fundo (blobs), elemento gráfico recorrente da marca.
 // Renderizado atrás do conteúdo de cada seção, com baixa opacidade e blur.
 export default function Blobs({ className, tone = "beige" }: BlobsProps) {
-  const primary = tone === "dark" ? "bg-brand-terracotta/20" : "bg-brand-terracotta/25";
-  const secondary = tone === "dark" ? "bg-brand-beige/10" : "bg-brand-dark/10";
+  const primary = tone === "dark" ? "bg-brand-orange/20" : "bg-brand-orange/15";
+  const secondary = tone === "dark" ? "bg-brand-blue/20" : "bg-brand-blue/15";
 
   return (
     <div

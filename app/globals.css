@@ -7,9 +7,9 @@ html {
 }
 
 body {
-  @apply bg-brand-beige text-brand-dark font-body;
+  @apply bg-brand-bg text-brand-text font-body;
 }
 
 ::selection {
-  @apply bg-brand-terracotta text-brand-dark;
+  @apply bg-brand-orange text-brand-bg;
 }

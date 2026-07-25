@@ -7,12 +7,12 @@ import { siteConfig } from "@/data/siteConfig";
 // Seção de call-to-action final: "Vamos crescer juntos?"
 export default function CTA() {
   return (
-    <section id="contato" className="relative overflow-hidden bg-brand-dark px-6 py-24 sm:py-32">
+    <section id="contato" className="relative overflow-hidden bg-brand-surfaceAlt px-6 py-24 sm:py-32">
       <Blobs tone="dark" />
 
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center text-center">
         <Reveal>
-          <h2 className="font-display text-4xl font-bold uppercase leading-tight text-brand-beige sm:text-6xl">
+          <h2 className="font-display text-4xl font-bold uppercase leading-tight text-brand-text sm:text-6xl">
             {siteConfig.cta.heading}
           </h2>
 
@@ -21,7 +21,7 @@ export default function CTA() {
               href={siteConfig.social.whatsapp.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full bg-brand-terracotta px-7 py-3.5 font-body text-sm font-medium text-brand-dark transition-transform hover:scale-105"
+              className="group inline-flex items-center gap-2 rounded-full bg-brand-orange px-7 py-3.5 font-body text-sm font-medium text-brand-bg transition-transform hover:scale-105"
             >
               {siteConfig.cta.ctaLabel}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -31,7 +31,7 @@ export default function CTA() {
               href={siteConfig.social.instagram.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-brand-beige/30 px-7 py-3.5 font-body text-sm font-medium text-brand-beige transition-colors hover:border-brand-beige hover:bg-brand-beige/10"
+              className="inline-flex items-center gap-2 rounded-full border border-brand-text/25 px-7 py-3.5 font-body text-sm font-medium text-brand-text transition-colors hover:border-brand-blue hover:text-brand-blue"
             >
               <InstagramIcon />
               {siteConfig.social.instagram.handle}
