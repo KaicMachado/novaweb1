@@ -9,10 +9,10 @@ export default function Portfolio() {
     <section id="parceiros" className="relative px-6 py-24 sm:py-32">
       <div className="mx-auto max-w-6xl">
         <Reveal className="max-w-2xl">
-          <h2 className="font-display text-4xl font-bold uppercase text-brand-dark sm:text-5xl">
+          <h2 className="font-display text-4xl font-bold uppercase text-brand-text sm:text-5xl">
             {siteConfig.portfolio.heading}
           </h2>
-          <p className="mt-4 font-body text-lg text-brand-dark/70">
+          <p className="mt-4 font-body text-lg text-brand-text/70">
             {siteConfig.portfolio.supportingText}
           </p>
         </Reveal>

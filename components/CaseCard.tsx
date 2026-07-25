@@ -17,9 +17,9 @@ export default function CaseCard({ item }: CaseCardProps) {
     <motion.div
       whileHover={{ y: -6 }}
       transition={{ duration: 0.3, ease: "easeOut" }}
-      className="group flex flex-col overflow-hidden rounded-3xl border border-brand-dark/10 bg-brand-cream/80 shadow-sm transition-shadow hover:shadow-xl hover:shadow-brand-dark/10"
+      className="group flex flex-col overflow-hidden rounded-3xl border border-brand-border bg-brand-surface shadow-sm transition-shadow hover:shadow-xl hover:shadow-black/40"
     >
-      <div className="relative flex aspect-[4/3] items-center justify-center bg-brand-terracotta/15">
+      <div className="relative flex aspect-[4/3] items-center justify-center bg-brand-surfaceAlt">
         {item.image ? (
           <Image
             src={item.image}
@@ -28,18 +28,18 @@ export default function CaseCard({ item }: CaseCardProps) {
             className="object-contain p-3"
           />
         ) : (
-          <Briefcase className="h-10 w-10 text-brand-dark/30" strokeWidth={1.5} />
+          <Briefcase className="h-10 w-10 text-brand-text/30" strokeWidth={1.5} />
         )}
       </div>
 
       <div className="flex flex-1 flex-col gap-2 p-6">
-        <span className="font-body text-xs font-semibold uppercase tracking-widest2 text-brand-terracotta">
+        <span className="font-body text-xs font-semibold uppercase tracking-widest2 text-brand-orange">
           {item.category}
         </span>
-        <h3 className="font-display text-lg font-semibold text-brand-dark">
+        <h3 className="font-display text-lg font-semibold text-brand-text">
           {item.name}
         </h3>
-        <p className="font-body text-sm leading-relaxed text-brand-dark/70">
+        <p className="font-body text-sm leading-relaxed text-brand-text/70">
           {item.description}
         </p>
 
@@ -48,7 +48,7 @@ export default function CaseCard({ item }: CaseCardProps) {
             href={item.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 inline-flex items-center gap-1.5 self-start font-body text-sm font-medium text-brand-dark transition-colors hover:text-brand-terracotta"
+            className="mt-3 inline-flex items-center gap-1.5 self-start font-body text-sm font-medium text-brand-blue transition-colors hover:text-brand-blueLight"
           >
             Visitar site
             <ExternalLink className="h-3.5 w-3.5" />

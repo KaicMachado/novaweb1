@@ -22,14 +22,14 @@ export default function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "bg-brand-beige/90 shadow-sm backdrop-blur-md"
+          ? "bg-brand-bg/90 shadow-sm shadow-black/40 backdrop-blur-md"
           : "bg-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a href="#topo" className="flex items-center gap-2">
           <Logo />
-          <span className="font-display text-lg font-bold tracking-wide text-brand-dark">
+          <span className="font-display text-lg font-bold tracking-wide text-brand-text">
             {siteConfig.name}
           </span>
         </a>
@@ -39,7 +39,7 @@ export default function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="font-body text-sm font-medium tracking-wide text-brand-dark/80 transition-colors hover:text-brand-terracotta"
+              className="font-body text-sm font-medium tracking-wide text-brand-text/80 transition-colors hover:text-brand-orange"
             >
               {item.label}
             </a>
@@ -50,7 +50,7 @@ export default function Header() {
           href={siteConfig.social.whatsapp.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden rounded-full bg-brand-dark px-5 py-2.5 font-body text-sm font-medium text-brand-beige transition-transform hover:scale-105 md:inline-block"
+          className="hidden rounded-full bg-brand-orange px-5 py-2.5 font-body text-sm font-medium text-brand-bg transition-transform hover:scale-105 md:inline-block"
         >
           Vamos conversar
         </a>
@@ -58,7 +58,7 @@ export default function Header() {
         <button
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           onClick={() => setOpen((v) => !v)}
-          className="text-brand-dark md:hidden"
+          className="text-brand-text md:hidden"
         >
           {open ? <X className="h-7 w-7" /> : <Menu className="h-7 w-7" />}
         </button>
@@ -71,7 +71,7 @@ export default function Header() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="overflow-hidden bg-brand-beige/95 backdrop-blur-md md:hidden"
+            className="overflow-hidden bg-brand-surface/95 backdrop-blur-md md:hidden"
           >
             <div className="flex flex-col gap-4 px-6 pb-6 pt-2">
               {siteConfig.nav.map((item) => (
@@ -79,7 +79,7 @@ export default function Header() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="font-body text-base font-medium text-brand-dark/80"
+                  className="font-body text-base font-medium text-brand-text/80"
                 >
                   {item.label}
                 </a>
@@ -89,7 +89,7 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
-                className="mt-2 rounded-full bg-brand-dark px-5 py-3 text-center font-body text-sm font-medium text-brand-beige"
+                className="mt-2 rounded-full bg-brand-orange px-5 py-3 text-center font-body text-sm font-medium text-brand-bg"
               >
                 Vamos conversar
               </a>
